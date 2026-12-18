@@ -18,3 +18,10 @@ This repo is for a plugin that can be used with PsychoPy which allows bookended 
 ### iPhone LSL Bridge 
 This repo is for an iPhone app that I wrote that uses the same LSL messaging as the PyschoPy plugin.  This app connects to a computer via bluetooth and uses that to send stimulus event messages.  The app allows the user to create and save task profiles, which allows them to program a set of event mark buttons or toggle buttons in the app.  In run-mode, the profile is used to send custom messages to the computer over bluetooth from the iPhone, which means that the lab assistant can freely move in the lab, walk behind the subject in gait studies, etc.  The iPhone BLE has a typical range of about 10m (although that is in ideal conditions).  The app also let's you send metadata to retrospectly add comments/metadata about events.  For example, you can use the app to mark events as "mistakenly pressed button" or to add custom text which is then logged with the event.
 
+# NIRS Recording Apps
+
+## iOS PsychoPy
+This is an app (work in progress) that allows us to run a PsychoPy Java script file (created in PsychoPy Builder and then copy/pasted on the the iPad or iPhone).  The app doubles as a data collection tool for a MUSE-ATHENA or MENDI-NIRS device, which allows us to both present a custom task on an iPad and collect (and analyze in realtime) the evoked brain signals from fNIRS.  This is a work in progress and most of the code/methods have not been fully validated yet.
+
+## iPhone fNIRS RecordIR
+This is an iPhone app that allows the participant to collect their own brain signals using a MUSE or Mendi NIRS device.  This app has a few cognitive tasks as well as some "Somanetics syle" baseline StO2 assessments using the multi-distance fNIRS sensors.  This code remains largely scientifically unvalidated and is a work-in-progress.
